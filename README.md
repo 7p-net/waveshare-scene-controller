@@ -40,7 +40,7 @@ The display cutout is 111.30 mm by 74 mm.
 
 ## Firmware
 
-The panel runs the [Z-Rated scene controller](https://github.com/zembrzycki/zrated-scene-controller) ESPHome configuration.
+The panel runs the [Z-Rated scene controller](https://github.com/7p-net/zrated-scene-controller) ESPHome configuration.
 
 ## Board dimensions
 
